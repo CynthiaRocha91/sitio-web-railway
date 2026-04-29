@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sitio Web en la Nube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <img src="logo.png" alt="Logo del sitio" class="logo">
+      <h1>Mi Sitio Web en la Nube</h1>
+    </div>
+
+    <!-- BODY -->
+    <div class="body">
+      <h2>Desarrollo de aplicaciones web en servicios de la nube</h2>
+      <p>
+        Este sitio web fue creado como parte de la actividad 3.2, utilizando una plataforma de computación en la nube.
+      </p>
+
+      <!-- VIDEO -->
+      <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+        title="Video" frameborder="0" allowfullscreen>
+      </iframe>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <p>Curso: Conceptualización de servicios en la nube</p>
+      <p>Nombre: Cynthia Jeanette Sánchez Rocha</p>
+      <p>Código: TU_CÓDIGO</p>
+      <p>Correo: TU_CORREO</p>
+    </div>
+
+  </div>
+
+</body>
+</html>

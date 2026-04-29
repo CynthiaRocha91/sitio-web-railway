@@ -1,0 +1,54 @@
+/* FONDO */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* CONTENEDOR */
+.container {
+  width: 80%;
+  margin: 40px auto;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  background-color: #1d3557;
+  color: white;
+  padding: 20px;
+}
+
+/* LOGO */
+.logo {
+  width: 90px;
+  height: 90px;
+  margin-right: 20px;
+}
+
+/* BODY */
+.body {
+  padding: 40px;
+  text-align: center;
+}
+
+/* VIDEO */
+iframe {
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #1d3557;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
